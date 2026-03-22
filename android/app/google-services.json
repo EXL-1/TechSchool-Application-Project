@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "449",
+    "project_id": "project-904",
+    "storage_bucket": "project-904.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:449:android:945",
+        "android_client_info": {
+          "package_name": "AS2.AS2"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "current_key_example"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

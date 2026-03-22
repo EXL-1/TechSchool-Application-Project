@@ -1,0 +1,37 @@
+{permissions?.canManageResources && (
+            <View>
+              <ModalBoxComponent
+                title="Assignment Details"
+                visible={optionsVisible}
+                setVisible={setOptionsVisible}
+                containerStyle={[globalStyles.modalContainer]}
+                modalStyle={[globalStyles.modalContent, { maxWidth: "90%" }]}
+                onClose={() => setOptionsVisible(false)}
+              >
+                <DefaultTextComponent
+                  text={`Assignment: ${item?.title || "N/A"}`}
+                  style={[globalStyles.centeredText, { fontWeight: "bold" }]}
+                />
+
+                <DefaultTextComponent
+                  text={`Description: ${item?.description || "N/A"}`}
+                  style={[globalStyles.centeredText]}
+                />
+
+                <DefaultTextComponent
+                  text={`Deadline: ${formatDate(item.deadline) || "N/A"}`}
+                  style={[
+                    globalStyles.centeredText,
+                    { color: colors.error, fontWeight: "bold" },
+                  ]}
+                />
+
+                <PrimaryButton
+                  text="Modify Assignment"
+                  onPress={() => {
+                    navigation.navigate("EditAssignment");
+                    setOptionsVisible(false);
+                  }}
+                  style={[globalStyles.buttonWideStyle, { marginBottom: 10 }]}
+                />
+              </ModalBoxComponent>
