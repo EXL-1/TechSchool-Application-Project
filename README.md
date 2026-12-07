@@ -46,6 +46,8 @@ The application uses Firestore for structured data storage, with the following c
 ## Project Structure
 
 ```
+├── .github/
+│   └── dependabot.yml  # Weekly automated dependency updates (npm & GitHub Actions)
 ├── project/
 │   ├── backend/        # Firebase configuration and backend services
 │   ├── components/     # Reusable UI components
@@ -59,3 +61,15 @@ The application uses Firestore for structured data storage, with the following c
 ├── app.json            # Expo configuration file
 └── package.json        # Project dependencies and scripts
 ```
+
+## Getting Started
+
+```bash
+npm install
+npm start          # Expo dev server
+npm run android    # Run on Android
+npm run ios        # Run on iOS
+npm run web        # Run in browser
+```
+
+Automated weekly dependency updates are configured in `.github/dependabot.yml`.
